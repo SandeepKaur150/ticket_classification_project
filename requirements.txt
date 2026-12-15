@@ -1,3 +1,11 @@
-pandas
-scikit-learn
+torch
+transformers
+accelerate
 datasets
+scikit-learn
+pandas
+numpy
+matplotlib
+openai
+python-dotenv
+captum
